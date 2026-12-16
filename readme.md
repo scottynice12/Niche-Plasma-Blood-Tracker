@@ -1,6 +1,10 @@
 ## What This Project Does
 
 This automated pipeline tracks emerging medical plasma research—including blood plasma therapies, apheresis, and cold atmospheric plasma treatments—without any manual upkeep. Every week, it pulls new peer-reviewed studies and active human clinical trials, uses AI to filter out unrelated physics noise and translate complex abstracts into plain English, and automatically publishes a clean, updated digest to GitHub Pages.
+Requirements:   
+An API key you put inside secrets
+Need to utilize github actions
+Patience for the weekly update
 
 What each file does:
 
