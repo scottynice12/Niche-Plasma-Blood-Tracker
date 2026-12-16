@@ -52,26 +52,26 @@ ${JSON.stringify(rawData.slice(0, 25))}
     header { border-bottom: 1px solid #334155; padding-bottom: 1rem; margin-bottom: 2rem; }
     h1 { margin: 0; color: #38bdf8; font-size: 1.8rem; }
     .meta { color: #94a3b8; font-size: 0.9rem; margin-top: 0.25rem; }
+    .disclaimer { margin-top: 0.85rem; padding: 0.65rem 0.9rem; background: #1e293b; border-left: 3px solid #38bdf8; border-radius: 6px; color: #94a3b8; font-size: 0.82rem; line-height: 1.45; }
     .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 1.25rem; margin-bottom: 1.25rem; }
     .badge { display: inline-block; background: #0284c7; color: #fff; font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: 999px; margin-bottom: 0.5rem; }
     h2 { margin: 0.25rem 0 0.75rem; font-size: 1.2rem; }
     h2 a { color: #f8fafc; text-decoration: none; }
     h2 a:hover { color: #38bdf8; text-decoration: underline; }
     p { margin: 0.4rem 0; color: #cbd5e1; font-size: 0.95rem; }
-    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #334155; color: #94a3b8; font-size: 0.85rem; line-height: 1.5; }
   </style>
 </head>
 <body>
   <header>
     <h1>Weekly Niche Plasma Therapy Tracker</h1>
     <div class="meta">Updated: ${todayStr} • Sources: ClinicalTrials.gov & OpenAlex</div>
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong> This tracker aggregates publicly available clinical trials and research literature for informational and educational purposes only. It does not provide medical advice, diagnosis, or treatment recommendations. Always consult a qualified healthcare provider regarding any medical condition or clinical trial.
+    </div>
   </header>
   <main>
     ${cardsHtml}
   </main>
-  <footer>
-    <strong>Disclaimer:</strong> This tracker aggregates publicly available clinical trials and research literature for informational and educational purposes only. It does not provide medical advice, diagnosis, or treatment recommendations. Always consult a qualified healthcare provider regarding any medical condition or clinical trial.
-  </footer>
 </body>
 </html>`;
 
