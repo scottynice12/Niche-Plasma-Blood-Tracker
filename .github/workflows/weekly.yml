@@ -1,0 +1,48 @@
+name: Weekly Plasma Tracker
+
+on:
+  schedule:
+    - cron: '0 18 * * 0' # Every Sunday at 18:00 UTC
+  workflow_dispatch:      # Adds a manual "Run workflow" button
+
+permissions:
+  contents: write         # Allows saving index.html back to your repo
+
+jobs:
+  build-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python packages
+        run: pip install requests
+
+      - name: Run Python fetcher
+        run: python fetch_weekly.py
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install JS packages
+        run: npm install
+
+      - name: Run JS curator
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node curate_digest.js
+
+      - name: Commit and push updated webpage
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add index.html
+          git commit -m "Update weekly plasma research digest" || exit 0
+          git push
