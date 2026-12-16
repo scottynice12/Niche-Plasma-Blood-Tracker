@@ -42,7 +42,7 @@ jobs:
       - name: Commit and push updated webpage
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
+          git config user.email "actions-bot@example.com"
           git add index.html
           git commit -m "Update weekly plasma research digest" || exit 0
           git push
