@@ -24,6 +24,15 @@ File 4: .github/workflows/weekly.yml
 (Type .github/workflows/weekly.yml directly into the filename box—GitHub creates the nested folders automatically.)
 Runs your Python and Node.js scripts every Sunday at 6:00 PM UTC (11:00 AM MST) and pushes the updated index.html to your repo.
 
+## Who This Research Could Help
+
+The studies and trials tracked by this tool focus on therapies being explored for several patient groups, including:
+
+* **Autoimmune & Neurologic Patients:** Individuals managing conditions like myasthenia gravis, Guillain-Barré syndrome, multiple sclerosis, or autoimmune encephalitis who may benefit from therapeutic plasma exchange (TPE) to clear harmful antibodies.
+* **Cancer Patients:** Patients with localized or treatment-resistant tumors where cold atmospheric plasma (CAP) and plasma-activated media are being studied as targeted, minimally invasive oncology treatments.
+* **Chronic Wound & Infection Patients:** Individuals dealing with diabetic ulcers, severe burns, or antibiotic-resistant bacterial infections where cold plasma sterilization and tissue-regeneration therapies are being tested.
+* **Orthopedic & Joint Injury Patients:** Patients recovering from tendon, ligament, or cartilage damage exploring platelet-rich plasma (PRP) and regenerative plasma-derived treatments.
+* **Immunocompromised & Rare Disease Patients:** Individuals relying on plasma-derived biologics, immunoglobulins, or convalescent plasma to fight severe infections or rare immune deficiencies.
 
 
 
