@@ -58,6 +58,7 @@ ${JSON.stringify(rawData.slice(0, 25))}
     h2 a { color: #f8fafc; text-decoration: none; }
     h2 a:hover { color: #38bdf8; text-decoration: underline; }
     p { margin: 0.4rem 0; color: #cbd5e1; font-size: 0.95rem; }
+    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #334155; color: #94a3b8; font-size: 0.85rem; line-height: 1.5; }
   </style>
 </head>
 <body>
@@ -68,6 +69,9 @@ ${JSON.stringify(rawData.slice(0, 25))}
   <main>
     ${cardsHtml}
   </main>
+  <footer>
+    <strong>Disclaimer:</strong> This tracker aggregates publicly available clinical trials and research literature for informational and educational purposes only. It does not provide medical advice, diagnosis, or treatment recommendations. Always consult a qualified healthcare provider regarding any medical condition or clinical trial.
+  </footer>
 </body>
 </html>`;
 
