@@ -1,3 +1,6 @@
+> **Disclaimer:** This project aggregates publicly available clinical trials and research literature from ClinicalTrials.gov and OpenAlex for informational and educational purposes only. It does not provide medical advice, diagnosis, or treatment recommendations. Always consult a qualified healthcare provider regarding any medical condition or clinical trial.
+
+
 ## What This Project Does
 
 This automated pipeline tracks emerging medical plasma research—including blood plasma therapies, apheresis, and cold atmospheric plasma treatments—without any manual upkeep. Every week, it pulls new peer-reviewed studies and active human clinical trials, uses AI to filter out unrelated physics noise and translate complex abstracts into plain English, and automatically publishes a clean, updated digest to GitHub Pages.
