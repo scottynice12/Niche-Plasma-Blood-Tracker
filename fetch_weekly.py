@@ -17,7 +17,7 @@ KEYWORDS = [
 
 
 def fetch_clinical_trials(keyword):
-  url = "https://clinicaltrials.gov" + "/api/v2/studies"
+  url = "https://" + "clinicaltrials.gov/api/v2/studies"
   params = {
       "query.term": keyword,
       "filter.overallStatus": "RECRUITING,NOT_YET_RECRUITING",
@@ -43,7 +43,7 @@ def fetch_clinical_trials(keyword):
         "title": ident.get("briefTitle"),
         "stage": ", ".join(design.get("phases", ["Clinical Trial"])),
         "summary": desc.get("briefSummary", ""),
-        "url": "https://clinicaltrials.gov" + str(nct_id),
+        "url": "https://" + "clinicaltrials.gov/study/" + str(nct_id),
     })
   return results
 
@@ -60,7 +60,7 @@ def reconstruct_abstract(inverted_index):
 
 
 def fetch_openalex_works(keyword):
-  url = "https://openalex.org" + "/works"
+  url = "https://" + "api.openalex.org/works"
   params = {
       "search": keyword,
       "filter": f"from_publication_date:{last_week},has_abstract:true",
